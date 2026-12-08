@@ -7,7 +7,7 @@ import { OfferCardBr } from "@/components/august-2026/br/offer-card-br"
 import { GuaranteeSectionBr } from "@/components/august-2026/br/guarantee-section-br"
 import { FaqSectionBr } from "@/components/august-2026/br/faq-section-br"
 
-const CHECKOUT_URL_BR = "https://pay.hotmart.com/Q106988016O?off=lhp0ja0w&checkoutMode=10"
+const CHECKOUT_URL_BR = "https://app.zuptos.com.br/checkout/32a5e18b1b1fa1be"
 
 export default function Page() {
   return (
