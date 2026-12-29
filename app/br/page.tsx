@@ -1,27 +1,28 @@
 import type { Metadata } from "next"
-import { Pv1Landing } from "@/components/pv1-br/pv1-landing"
+import { Pv9Landing } from "@/components/pv9-br/pv9-landing"
 
-const title = "100 Receitas de Picolés Recheados Lucrativos | Frozen Gourmet"
+const title = "100 Bolos Sorvetes Artesanais™ | Edição Verão 2027"
 const description =
-  "Aprenda a produzir e vender 100 sabores de picolés recheados artesanais com receitas ilustradas, medidas em gramas e mL e passo a passo. Planos a partir de R$ 10,00."
+  "Aprenda a produzir e vender 100 Bolos Sorvetes Artesanais™, incluindo o Dubai de Pistache, com receitas ilustradas em gramas e mL e preparo em 6 etapas. Planos a partir de R$ 10,00."
 const shareDescription =
-  "Receitas ilustradas com base, recheio, montagem em 5 etapas e dica de textura para produzir em casa e vender."
+  "Receitas ilustradas com massa, sorvete, recheio, cobertura e passo a passo em 6 etapas para fazer em casa e vender."
 
 export const metadata: Metadata = {
   title,
   description,
+  authors: [{ name: "Cultivo Vertical" }],
   openGraph: {
-    title: "100 Receitas de Picolés Recheados Lucrativos",
+    title,
     description: shareDescription,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "100 Receitas de Picolés Recheados Lucrativos",
+    title,
     description: shareDescription,
   },
 }
 
 export default function BrPage() {
-  return <Pv1Landing />
+  return <Pv9Landing />
 }
