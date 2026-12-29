@@ -1,17 +1,19 @@
 import type { ReactNode } from "react"
-import { Montserrat, Roboto } from "next/font/google"
+import localFont from "next/font/local"
 import "./pv9.css"
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["700", "800", "900"],
+// Fontes hospedadas no próprio projeto: next/font/google quebra o build do Turbopack na Vercel
+// ao resolver as URLs variáveis do Google Fonts ("next/font/google queries have exactly one entry").
+const montserrat = localFont({
+  src: "./fonts/montserrat-variable.woff2",
+  weight: "700 900",
   variable: "--font-montserrat",
   display: "swap",
 })
 
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+const roboto = localFont({
+  src: "./fonts/roboto-variable.woff2",
+  weight: "400 700",
   variable: "--font-roboto",
   display: "swap",
 })
