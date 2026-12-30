@@ -161,7 +161,7 @@ export function OfferSection() {
                   </div>
                   <p className="mt-2 font-body text-xs text-muted-foreground">{"Apenas R$ 19,90 a mais para levar os 3 bônus"}</p>
                 </div>
-                <a href="https://pay.cakto.com.br/386yqg7" className="group mt-6 flex min-h-16 w-full items-center justify-center gap-3 rounded-xl bg-technical px-4 py-4 text-center font-display text-base font-black uppercase leading-tight text-primary-foreground shadow-[var(--shadow-cta)] transition-all hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+                <a href="https://pay.cakto.com.br/36gxo5i_1592354" className="group mt-6 flex min-h-16 w-full items-center justify-center gap-3 rounded-xl bg-technical px-4 py-4 text-center font-display text-base font-black uppercase leading-tight text-primary-foreground shadow-[var(--shadow-cta)] transition-all hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
                   <span>{"Quero o Plano Completo"}</span>
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right size-5 shrink-0 transition-transform group-hover:translate-x-1" aria-hidden="true">
                     <path d="M5 12h14" />
