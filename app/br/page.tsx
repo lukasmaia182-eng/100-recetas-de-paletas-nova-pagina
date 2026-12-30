@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Script from "next/script"
 import { Pv9Landing } from "@/components/pv9-br/pv9-landing"
 
 const title = "100 Bolos Sorvetes Artesanais™ | Edição Verão 2027"
@@ -24,5 +25,10 @@ export const metadata: Metadata = {
 }
 
 export default function BrPage() {
-  return <Pv9Landing />
+  return (
+    <>
+      <Script id="cakto-checkout-tracker" src="https://api.cakto.com.br/api/product/checkout/tracker.js" strategy="afterInteractive" />
+      <Pv9Landing />
+    </>
+  )
 }
