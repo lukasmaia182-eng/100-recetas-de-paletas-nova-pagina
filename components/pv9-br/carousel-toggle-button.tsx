@@ -1,6 +1,7 @@
 "use client"
 
 import { Pause, Play } from "lucide-react"
+import { pv9CtaSurface } from "./cta-styles"
 
 type CarouselToggleButtonProps = {
   playing: boolean
@@ -12,7 +13,7 @@ export function CarouselToggleButton({ playing, onToggle }: CarouselToggleButton
     <button
       type="button"
       onClick={onToggle}
-      className="mx-auto mt-4 flex min-h-11 items-center gap-2 rounded-full border border-border bg-card px-4 font-body text-xs font-medium text-muted-foreground transition-colors hover:bg-muted focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring"
+      className={`mx-auto mt-4 flex min-h-11 items-center gap-2 px-4 font-display text-xs font-extrabold uppercase tracking-wide ${pv9CtaSurface}`}
     >
       {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
       {playing ? "Pausar movimento" : "Retomar movimento"}
