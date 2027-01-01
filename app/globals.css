@@ -63,6 +63,10 @@
 
 :root {
   color-scheme: light;
+  --font-anton: 'Anton', sans-serif;
+  --font-baloo: 'Baloo 2', sans-serif;
+  --font-nunito: 'Nunito', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
   --morango: #e94b64;
   --morango-dark: #cf3450;
   --creme: #fff1d6;

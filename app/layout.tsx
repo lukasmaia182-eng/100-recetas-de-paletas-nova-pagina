@@ -1,32 +1,6 @@
 import type { Metadata, Viewport } from 'next'
-import { Anton, Baloo_2, Nunito, Playfair_Display } from 'next/font/google'
 import { SiteTracking } from '@/components/site-tracking'
 import './globals.css'
-
-const anton = Anton({
-  subsets: ['latin'],
-  weight: ['400'],
-  variable: '--font-anton',
-})
-
-const baloo = Baloo_2({
-  subsets: ['latin'],
-  weight: ['500', '600', '700', '800'],
-  variable: '--font-baloo',
-})
-
-const playfair = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['500', '600', '700', '800', '900'],
-  style: ['normal', 'italic'],
-  variable: '--font-playfair',
-})
-
-const nunito = Nunito({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-nunito',
-})
 
 export const metadata: Metadata = {
   title: '100 Paletas Rellenas y Cremosas',
@@ -63,7 +37,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es" className={`bg-background ${anton.variable} ${baloo.variable} ${nunito.variable} ${playfair.variable}`}>
+    <html lang="es" className="bg-background">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,700;1,800;1,900&display=swap"
+        />
+      </head>
       <body className="font-sans antialiased">
         <SiteTracking />
         {children}

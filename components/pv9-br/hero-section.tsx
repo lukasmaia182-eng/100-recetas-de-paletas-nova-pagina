@@ -105,8 +105,12 @@ export function HeroSection() {
               </div>
             </div>
           </div>
-          <ScrollToOfferButton className="mt-3.5 max-w-[340px] sm:mt-5 sm:max-w-md">
-            {"Quero conhecer as 100 receitas"}
+          <ScrollToOfferButton
+            variant="cta"
+            subLabel="Pagamento único · Sem mensalidades · Acesso imediato"
+            className="mt-4 max-w-md"
+          >
+            {"QUERO AS 100 RECEITAS"}
           </ScrollToOfferButton>
           <p className="mt-2 flex items-center justify-center gap-1.5 font-body text-[11px] text-primary-foreground/80 sm:mt-3 sm:gap-2 sm:text-xs">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-monitor-smartphone size-3.5 shrink-0 text-lime sm:size-4" aria-hidden="true">

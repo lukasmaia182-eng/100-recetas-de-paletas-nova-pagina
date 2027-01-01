@@ -15,7 +15,7 @@ export function Pv9Landing() {
     <div className="pv1-scope">
       <main
         lang="pt-BR"
-        className="pv1-offer-theme w-full max-w-full overflow-hidden bg-background font-body text-foreground"
+        className="pv1-offer-theme w-full max-w-full overflow-x-clip bg-background font-body text-foreground"
       >
         <HeroSection />
         <RecipesSection />

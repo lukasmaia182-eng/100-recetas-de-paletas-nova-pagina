@@ -1,6 +1,6 @@
 import { betterAuth } from "better-auth"
 import { admin } from "better-auth/plugins"
-import { Pool } from "pg"
+import { pool } from "@/lib/db"
 
 function getBaseURL() {
   if (process.env.BETTER_AUTH_URL) return process.env.BETTER_AUTH_URL
@@ -21,7 +21,7 @@ const trustedOrigins = [
 export const auth = betterAuth({
   baseURL: getBaseURL(),
   trustedOrigins,
-  database: new Pool({ connectionString: process.env.DATABASE_URL }),
+  database: pool,
   emailAndPassword: {
     enabled: true,
     // Cadastro público desligado: somente o admin cria logins pelo painel.
