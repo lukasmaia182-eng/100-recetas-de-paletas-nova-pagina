@@ -1,3 +1,5 @@
+import { pv9CtaSurface } from "./cta-styles"
+
 export function OfferSection() {
   return (
     <>
@@ -72,12 +74,12 @@ export function OfferSection() {
                   </div>
                   <p className="mt-2 font-body text-xs text-muted-foreground">{"Produto 100% digital • 114 páginas planejadas"}</p>
                 </div>
-                <a href="https://pay.cakto.com.br/34av938_1575778" className="group mt-6 flex min-h-14 w-full items-center justify-center gap-2 rounded-xl border-2 border-forest bg-card px-4 py-3.5 text-center font-display text-sm font-black uppercase leading-tight text-forest transition-colors hover:bg-secondary focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
-                  <span>{"Quero o Plano Básico"}</span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right size-4 shrink-0 transition-transform group-hover:translate-x-1" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
-                  </svg>
+                <a href="https://pay.cakto.com.br/34av938_1575778" className={`group relative mt-6 flex w-full flex-col items-center justify-center px-6 py-4 text-center font-display text-lg font-extrabold uppercase sm:text-xl ${pv9CtaSurface}`}>
+                  <span className="leading-tight text-balance">{"Quero as 100 receitas"}</span>
+                  <span className="mt-1 text-[11px] font-semibold leading-snug text-white/85 sm:text-xs">
+                    <span className="whitespace-nowrap">{"Pagamento único · Sem mensalidades ·"}</span>{" "}
+                    <span className="whitespace-nowrap">{"Acesso imediato"}</span>
+                  </span>
                 </a>
                 <p className="mt-3 flex items-center justify-center gap-1.5 text-center font-body text-xs text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-shield-check size-4 shrink-0 text-forest" aria-hidden="true">
@@ -161,7 +163,7 @@ export function OfferSection() {
                   </div>
                   <p className="mt-2 font-body text-xs text-muted-foreground">{"Apenas R$ 19,90 a mais para levar os 3 bônus"}</p>
                 </div>
-                <a href="https://pay.cakto.com.br/36gxo5i_1592354" className="group mt-6 flex min-h-16 w-full items-center justify-center gap-3 rounded-xl bg-technical px-4 py-4 text-center font-display text-base font-black uppercase leading-tight text-primary-foreground shadow-[var(--shadow-cta)] transition-all hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+                <a href="https://pay.cakto.com.br/36gxo5i_1592354" className={`group mt-6 flex min-h-16 w-full items-center justify-center gap-3 px-6 py-4 text-center font-display text-lg font-extrabold uppercase leading-tight sm:text-xl ${pv9CtaSurface}`}>
                   <span>{"Quero o Plano Completo"}</span>
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right size-5 shrink-0 transition-transform group-hover:translate-x-1" aria-hidden="true">
                     <path d="M5 12h14" />
