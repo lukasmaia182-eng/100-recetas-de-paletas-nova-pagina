@@ -149,7 +149,7 @@ export function HeroCarousel({ onOfferClick }: HeroCarouselProps) {
         >
           100 Bolos Sorvetes Artesanais™ · Edição Verão 2027
         </p>
-        <div className="relative flex h-[clamp(270px,46vw,500px)] w-full max-w-[1380px] items-center justify-center">
+        <div className="pv5-hero-stage relative flex h-[clamp(270px,46vw,500px)] w-full max-w-[1380px] items-center justify-center">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-0 top-[6%] z-10 flex items-center justify-center overflow-hidden sm:top-[2%]"
@@ -221,8 +221,8 @@ export function HeroCarousel({ onOfferClick }: HeroCarouselProps) {
                 tabIndex={isNear ? 0 : -1}
                 className={`pv5-plate-slot absolute top-[57%] left-1/2 rounded-full border-0 bg-transparent p-0 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white/90 ${
                   isActive
-                    ? "z-30 h-[clamp(220px,58vw,385px)] w-[clamp(220px,58vw,385px)] sm:h-[clamp(260px,36vw,395px)] sm:w-[clamp(260px,36vw,395px)]"
-                    : "z-20 h-[clamp(140px,36vw,230px)] w-[clamp(140px,36vw,230px)] cursor-pointer sm:h-[clamp(160px,22vw,245px)] sm:w-[clamp(160px,22vw,245px)]"
+                    ? "pv5-plate-active z-30 h-[clamp(220px,58vw,385px)] w-[clamp(220px,58vw,385px)] sm:h-[clamp(260px,36vw,395px)] sm:w-[clamp(260px,36vw,395px)]"
+                    : "pv5-plate-side z-20 h-[clamp(140px,36vw,230px)] w-[clamp(140px,36vw,230px)] cursor-pointer sm:h-[clamp(160px,22vw,245px)] sm:w-[clamp(160px,22vw,245px)]"
                 }`}
                 style={{
                   transform: `translate(calc(-50% + ${slot} * var(--pv5-orbit-step, 340px) + ${
