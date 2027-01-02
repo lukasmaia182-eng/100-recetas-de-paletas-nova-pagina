@@ -271,7 +271,7 @@ export function HeroCarousel({ onOfferClick }: HeroCarouselProps) {
         </div>
       </div>
 
-      <div className="relative z-30 mx-auto grid w-full max-w-[1380px] gap-6 px-5 pb-6 pt-2 sm:px-8 sm:pb-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-10 lg:pb-10">
+      <div className="pv5-hero-footer relative z-30 mx-auto grid w-full max-w-[1380px] gap-6 px-5 pb-6 pt-2 sm:px-8 sm:pb-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-10 lg:pb-10">
         <div key={`copy-${slide.id}`} className="pv5-copy-fade max-w-lg text-center lg:text-left">
           <div
             className="flex items-center justify-center gap-2.5 font-body text-[11px] font-semibold uppercase tracking-[0.16em] lg:justify-start"
