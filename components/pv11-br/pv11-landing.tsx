@@ -11,6 +11,7 @@ import { OfferSection } from "./offer-section"
 import { PrepareSection } from "./prepare-section"
 import { ProofCarousel } from "./proof-carousel"
 import { Pv11Effects } from "./pv11-effects"
+import { Pv11Trackers } from "./pv11-trackers"
 import { SocialProofToast } from "./social-proof-toast"
 import { UrgencyBar } from "./urgency-bar"
 
@@ -34,6 +35,7 @@ export function Pv11Landing() {
         <SocialProofToast />
       </div>
       <Pv11Effects />
+      <Pv11Trackers />
     </div>
   )
 }

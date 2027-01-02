@@ -17,13 +17,6 @@ const poppins = localFont({
   display: "swap",
 })
 
-const montserrat = localFont({
-  src: "./fonts/montserrat-variable.woff2",
-  weight: "700 900",
-  variable: "--font-montserrat",
-  display: "swap",
-})
-
 const roboto = localFont({
   src: "./fonts/roboto-variable.woff2",
   weight: "400 700",
@@ -33,6 +26,6 @@ const roboto = localFont({
 
 export default function BrLayout({ children }: { children: ReactNode }) {
   return (
-    <div className={`${poppins.variable} ${montserrat.variable} ${roboto.variable}`}>{children}</div>
+    <div className={`${poppins.variable} ${roboto.variable}`}>{children}</div>
   )
 }
