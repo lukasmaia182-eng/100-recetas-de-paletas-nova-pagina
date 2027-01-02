@@ -18,9 +18,12 @@ const nextConfig = {
     imageSizes: [64, 96, 128, 256, 384, 448, 640],
   },
   async headers() {
+    if (process.env.NODE_ENV !== "production") {
+      return []
+    }
     return [
       {
-        source: "/(.*)\\.(js|css|woff2|avif|webp|png|jpg|jpeg|svg|ico)",
+        source: "/(.*)\\.(woff2|avif|webp|png|jpg|jpeg|svg|ico)",
         headers: [
           { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
         ],

@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from "next"
+import type { Metadata } from "next"
 import { Pv11Landing } from "@/components/pv11-br/pv11-landing"
 
 const title = "100 Bolos Sorvetes Artesanais™ — Edição Verão 2027"
@@ -10,8 +10,6 @@ const shareDescription =
 export const metadata: Metadata = {
   title,
   description,
-  authors: [{ name: "Cultivo Vertical" }],
-  icons: [{ rel: "icon", url: "/assets/br/favicon.svg", type: "image/svg+xml" }],
   openGraph: {
     title,
     description: shareDescription,
@@ -22,11 +20,6 @@ export const metadata: Metadata = {
     title,
     description: shareDescription,
   },
-}
-
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
 }
 
 export default function BrPage() {
