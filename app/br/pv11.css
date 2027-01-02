@@ -10,3 +10,11 @@
 
 /* No original, html/body usam overflow-x:hidden, o que impede a barra de urgência (position:sticky) de fixar no topo durante a rolagem. Replicamos o mesmo comportamento. */
 .pv11-root .urgency-bar{position:relative}
+
+/* Mobile: prato em destaque maior (quase a largura toda da tela), com o nome do sabor atrás do prato. Desktop mantém os tamanhos originais. */
+@media (width<640px){
+  .pv11-root .pv5-cinematic-hero .pv5-hero-stage{height:clamp(300px,92vw,500px)}
+  .pv11-root .pv5-cinematic-hero .pv5-plate-active{width:clamp(250px,78vw,430px);height:clamp(250px,78vw,430px)}
+  .pv11-root .pv5-cinematic-hero .pv5-plate-side{width:clamp(110px,32vw,190px);height:clamp(110px,32vw,190px)}
+  .pv11-root .pv5-cinematic-hero .pv5-hero-footer{gap:14px;padding-bottom:14px}
+}
